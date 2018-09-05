@@ -1,2 +1,2 @@
-- [Source Code Reference](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/IEntriesHelper.cs)
+- [IEntriesHelper.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/IEntriesHelper.cs)
 
