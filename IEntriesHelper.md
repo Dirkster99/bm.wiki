@@ -1,0 +1,1 @@
+[Source Code](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/IEntriesHelper.cs)
