@@ -1,1 +1,1 @@
-- [Source Code Reference](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/EntriesHelperViewModel.cs)
+- [EntriesHelperViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/EntriesHelperViewModel.cs)
