@@ -13,4 +13,4 @@ The [BreadCrumbTestLib](../blob/master/Demos/BreadcrumbTestLib/) project is a li
 The dependencies in this solution adhere to the pattern described in this
 [Code Project article](https://www.codeproject.com/Articles/1236588/File-System-Controls-in-WPF-Version-III#ReferenceThemeLib) on WPF control design patterns (using a different demo application).
 
-The [BmLib](../blob/master/Demos/BmLib/) project implements the controls (view aspect) that is shown in the UI when the demo applications show the Modern UI Breadcrumb control.
+The [BmLib](../blob/master/BmLib/) project implements the controls (view aspect) that is shown in the UI when the demo applications show the Modern UI Breadcrumb control.
