@@ -6,8 +6,8 @@ The solution contains the assemblies and dependencies as shown in the UML deploy
 ![Dependencies](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Dependencies.uml.png)
 
 There are 2 Demo projects:
-- [GenericDemo](https://github.com/Dirkster99/bm/tree/master/Demos/GenericDemo) and
-- [ThemedDemo](https://github.com/Dirkster99/bm/tree/master/Demos/ThemedDemo)
+- [GenericDemo](../blob/master/Demos/GenericDemo) and
+- [ThemedDemo](../blob/master/Demos/ThemedDemo)
 
 The [BreadCrumbTestLib](../blob/master/Demos/BreadcrumbTestLib/) project is a library that implements demo aspects (such as ViewModel class definitions) that are used in both of the above demo programs.
 The dependencies in this project adhere to the pattern described in this
