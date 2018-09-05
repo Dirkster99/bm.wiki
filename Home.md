@@ -9,4 +9,5 @@ There are 2 Demo projects:
 - [GenericDemo](https://github.com/Dirkster99/bm/tree/master/Demos/GenericDemo) and
 - [ThemedDemo](https://github.com/Dirkster99/bm/tree/master/Demos/ThemedDemo)
 
-there dependencies and setup adheres to the pattern described in this [Code Project article](https://www.codeproject.com/Articles/1236588/File-System-Controls-in-WPF-Version-III) on WPF control design patterns (using a different demo application).
+there dependencies and setup adheres to the pattern described in this
+[Code Project article](https://www.codeproject.com/Articles/1236588/File-System-Controls-in-WPF-Version-III#ReferenceThemeLib) on WPF control design patterns (using a different demo application).
