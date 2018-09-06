@@ -21,6 +21,5 @@
 ### Interfaces
 - [IBreadcrumbViewModel](IBreadcrumbViewModel)
 - [IEntriesHelper](IEntriesHelper)
-- [ExTreeNodeViewModel](ExTreeNodeViewModel)
 - [ITreeSelector](ITreeSelector)
 - [ISupportTreeSelector](ISupportTreeSelector)
