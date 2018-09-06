@@ -2,10 +2,10 @@
 
 # Parts
 
-- PART_HotTrackGrid (Grid)
-- PART_Selected (Rectangle)
-- PART_Background (Rectangle)
-- PART_Highlight (Rectangle)
+- **PART_HotTrackGrid** (Grid)
+- **PART_Selected** (Rectangle)
+- **PART_Background** (Rectangle)
+- **PART_Highlight** (Rectangle)
 
 # Dependency Properties
 
