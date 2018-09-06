@@ -1,4 +1,4 @@
-# Breadcrumb Metro
+# Solution Dependencies
 
 This page shows the technical solution overview on the project.
 The solution contains the assemblies and dependencies as shown in the UML deployment graph
