@@ -19,11 +19,8 @@
 - [IEntriesHelper](IEntriesHelper)
 
 ### Interfaces
-[IEntriesHelper](IEntriesHelper)
-- [EntriesHelperViewModel](EntriesHelperViewModel)
-
-[ISupportTreeSelector](ISupportTreeSelector)
+- [IBreadcrumbViewModel](IBreadcrumbViewModel)
+- [IEntriesHelper](IEntriesHelper)
 - [ExTreeNodeViewModel](ExTreeNodeViewModel)
-
-[ITreeSelector](ITreeSelector)
+- [ITreeSelector](ITreeSelector)
 - [ISupportTreeSelector](ISupportTreeSelector)
