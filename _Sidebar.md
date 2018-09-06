@@ -22,4 +22,5 @@
 - [IBreadcrumbViewModel](IBreadcrumbViewModel)
 - [IEntriesHelper](IEntriesHelper)
 - [ITreeSelector](ITreeSelector)
+- [ITreeRootSelector](ITreeRootSelector)
 - [ISupportTreeSelector](ISupportTreeSelector)
