@@ -5,10 +5,10 @@ This class implements the viewmodel that drives each non-root [BreadcrumbTreeIte
 
 # Properties
 
-- Entries
+- **All**
 
   This property contains all child items that should be displayed below the [BreadcrumbTreeItem](BreadcrumbItem) that is bound to (**this**) viewmodel root item that drives the viewmodel that drives each non-root [BreadcrumbTreeItem](BreadcrumbItem) in the tree.
 
-- Selection
+- **Selection**
 
   TBD
