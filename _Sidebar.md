@@ -13,8 +13,8 @@
 - [BreadcrumbViewModel](BreadcrumbViewModel)
 - [ExTreeNodeViewModel](ExTreeNodeViewModel)
 - [EntriesHelperViewModel](EntriesHelperViewModel)
-- [TreeSelectorViewModel](TreeSelectorViewModel)
 - [TreeRootSelectorViewModel](TreeRootSelectorViewModel)
+- [TreeSelectorViewModel](TreeSelectorViewModel)
 
 ### Interfaces
 - [IBreadcrumbViewModel](IBreadcrumbViewModel)
