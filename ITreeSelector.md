@@ -1,1 +1,1 @@
-- [ITreeSelector.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/ITreeSelector.cs)
+- [ITreeSelector.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/ITreeSelector.cs) is implemented by [ISupportTreeSelector](ISupportTreeSelector)
