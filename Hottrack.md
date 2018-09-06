@@ -1,7 +1,5 @@
 - [HotTrack.xaml](../blob/master//BmLib/Controls/HotTrack.xaml)/[Hottrack.xaml.cs](../blob/master//BmLib/Controls/HotTrack.xaml.cs)
 
-![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Hottrack.png)
-
 # Parts
 
 - PART_HotTrackGrid (Grid)
@@ -32,3 +30,6 @@
 | FillFullRow (bool)         | TBD           |
 |                            |               |
 | UseTransition (bool)       | TBD           |
+
+# Screenshot
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Hottrack.png)
