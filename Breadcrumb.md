@@ -5,5 +5,14 @@
 - PART_DropDownList ([DropDownList](DropDown-and-DropDownList))
 - PART_SuggestBox (SuggestBoxBase)
 
+# Dependency Properties
+
+| Name (Type)                     | Description   |
+| ------------------------------- | ------------- |
+| OverflowGap (double)            | Implements the backing store field of the OverflowGap dependency property. The OverflowGap dependency property defines the gap that is displayed in the right most part of the BreadcrumbTree view to let the user click into this area when the switch should be turned on to display the text display with the SuggestBox. |
+|                                 |               |
+| RootItems (IEnumerable<object>) |               |
+
+
 # Screenshot
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/BreadcrumbControl.png)
