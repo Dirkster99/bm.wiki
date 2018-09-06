@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/BreadcrumbTreeItem_PART_CAPTIONBUTTON_PART_Toggle.png)
