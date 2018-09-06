@@ -1,7 +1,7 @@
 - [Switch.xaml](../blob/master//BmLib/Controls/Switch.xaml)/[Switch.xaml.cs](../blob/master//BmLib/Controls/Switch.xaml.cs)
 
 # Parts
-- PART_Toggle and PART_ToggleHotTrack
+- _PART_Toggle_ and _PART_ToggleHotTrack_
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Switch_PART_ToggleHotTrack.png)
 
 # Dependency Properties
