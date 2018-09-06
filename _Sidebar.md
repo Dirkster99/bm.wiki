@@ -5,7 +5,7 @@
 - [Breadcrumb](Breadcrumb)
 - [BreadcrumbTree](BreadcrumbTree)
 - [BreadcrumbItem](BreadcrumbItem)
-- [DropDown (DropDownList)](DropDown_DropDownList)
+- [DropDown (DropDownList)](DropDown-and-DropDownList)
 - [Hottrack](Hottrack)
 - [Switch](Switch)
 
