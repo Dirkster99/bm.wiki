@@ -1,1 +1,6 @@
+- [BreadcrumbItem.xaml](../blob/master/BmLib/Controls/Breadcrumbs/BreadcrumbItem.xaml)/[BreadcrumbItem.xaml.cs](../blob/master/BmLib/Controls/Breadcrumbs/BreadcrumbItem.xaml.cs)
+
+A *BreadcrumbItem* control is one item that is displayed with in a [BreadcrumbTree](BreadcrumbTree).
+
+# Screenshot
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/BreadcrumbTreeItem_PART_CAPTIONBUTTON_PART_Toggle.png)
