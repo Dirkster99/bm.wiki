@@ -5,9 +5,9 @@ A *Breadcrumb* control supports navigational use case within tree structured dat
 Typical use cases of a *Breadcrumb* control are very similar (if not equal) to those of a tree view. However, a major difference of the Breadcrumb control in comparison to a tree view is its ability to shrink with the available space, intuitive usage, and focus on always showing the currently selected path. The breadcrumb control requires very idle space in comparison to a tree view control, which enables UI designers to design less cluttered applications.
 
 # Parts
-- PART_Switch ([Switch](Switch))
-- PART_DropDownList ([DropDownList](DropDown-and-DropDownList))
-- PART_SuggestBox (SuggestBoxBase)
+- **PART_Switch**([Switch](Switch))
+- **PART_DropDownList** ([DropDownList](DropDown-and-DropDownList))
+- **PART_SuggestBox** (SuggestBoxBase)
 
 # Dependency Properties
 
