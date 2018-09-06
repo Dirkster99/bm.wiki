@@ -8,3 +8,27 @@
 - PART_Selected (Rectangle)
 - PART_Background (Rectangle)
 - PART_Highlight (Rectangle)
+
+# Dependency Properties
+
+| Name (Type)                | Description   |
+| -------------------------- | ------------- |
+| IsSelected (bool)          | TBD           |
+|                            |               |
+| SelectedBorderBrush (Brush)| TBD           |
+|                            |               |
+| BackgroundBrush (Brush)    | TBD           |
+|                            |               |
+| SelectedBrush (Brush)      | TBD           |
+|                            |               |
+| HighlightBrush (Brush)     | TBD           |
+|                            |               |
+| CornerRadius (CornerRadius)| TBD           |
+|                            |               |
+| IsDragging (bool)          | TBD           |
+|                            |               |
+| IsDraggingOver (bool)      | TBD           |
+|                            |               |
+| FillFullRow (bool)         | TBD           |
+|                            |               |
+| UseTransition (bool)       | TBD           |
