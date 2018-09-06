@@ -1,2 +1,2 @@
-- [IBreadcrumbViewModel.cs](Demos/BreadcrumbTestLib/ViewModels/Interfaces/IBreadcrumbViewModel.cs)
+- [IBreadcrumbViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/IBreadcrumbViewModel.cs)
 
