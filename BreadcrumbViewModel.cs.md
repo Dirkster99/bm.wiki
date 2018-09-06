@@ -1,4 +1,4 @@
-- [BreadcrumbViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/BreadcrumbViewModel.cs)
+- [BreadcrumbViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/BreadcrumbViewModel.cs) (implements [IBreadcrumbViewModel](IBreadcrumbViewModel))
 
 The **BreadcrumbViewModel** is the root ViewModel that manages all viewmodel details of the [Breadcrumb](Breadcrumb) control.
 
