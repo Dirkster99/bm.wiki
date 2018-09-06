@@ -1,3 +1,3 @@
 - [TreeRootSelectorViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/Tree/TreeSelectors/TreeRootSelectorViewModel.cs) inherits from [TreeSelectorViewModel](TreeSelectorViewModel), [ITreeRootSelector](ITreeRootSelector)
 
-The TreeRootSelectorViewModel is the base class for the implementation of the **Selection** property in the [ExTreeNodeViewModel](ExTreeNodeViewModel) object.
+The TreeRootSelectorViewModel is the base class for the implementation of the **Selection** property in the [BreadcrumbTreeRootViewModel](BreadcrumbTreeRootViewModel) object.
