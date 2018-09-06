@@ -6,7 +6,7 @@ This class implements the viewmodel root item that drives the root of the [Bread
 
 - Entries
 
-  This property contains all child items that should be displayed below the [BreadcrumbTreeItem](BreadcrumbItem) that is bound to this viewmodel object.
+  This property contains all child items that should be displayed below the [BreadcrumbTreeItem](BreadcrumbItem) that is bound to (**this**) viewmodel root item that drives the root of the [BreadcrumbTree](BreadcrumbTree).
 
 - Selection
 
