@@ -9,8 +9,8 @@
 
   Determines whether the Switch shows the content defined via the ContentOn dependency property (true) or the content defined via the ContentOff dependency property.
 
-- ContentOn
+- ContentOn (object)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Switch_ContentOn.png)
 
-- ContentOff
+- ContentOff (object)
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Switch_ContentOff.png)
