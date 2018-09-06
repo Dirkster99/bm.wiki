@@ -14,7 +14,7 @@
 
 ### ViewModels
 - [BreadcrumbViewModel](BreadcrumbViewModel)
-- [ExTreeNodeViewModel](ExTreeNodeViewModel)
+- [BreadcrumbTreeRootViewModel](ExTreeNodeViewModel)
 - [EntriesHelperViewModel](EntriesHelperViewModel)
 - [TreeRootSelectorViewModel](TreeRootSelectorViewModel)
 - [TreeSelectorViewModel](TreeSelectorViewModel)
