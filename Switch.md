@@ -1,9 +1,11 @@
+- [Switch.xaml](../blob/master//BmLib/Controls/Switch.xaml)/[Switch.xaml.cs](../blob/master//BmLib/Controls/Switch.xaml.cs)
 
-# PART_ToggleHotTrack
+# Parts
+- PART_ToggleHotTrack
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Switch_PART_ToggleHotTrack.png)
 
-# Content On
+- Content On
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Switch_ContentOn.png)
 
-# Content Off
+- Content Off
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Switch_ContentOff.png)
