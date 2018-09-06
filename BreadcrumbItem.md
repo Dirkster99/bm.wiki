@@ -3,8 +3,8 @@
 A *BreadcrumbTreeItem* control is one item that is displayed with in a [BreadcrumbTree](BreadcrumbTree). The content of a BreadcrumbTreeItem can be any other control (just like with <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.treeviewitem">TreeViewItem</a>).
 
 # Parts
-- *PART_Header* (FrameworkElement, inherited from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.treeviewitem">TreeViewItem</a>)
-- *ItemsHost* (ItemsPresenter, inherited from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.treeviewitem">TreeViewItem</a>)
+- **PART_Header** (FrameworkElement, inherited from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.treeviewitem">TreeViewItem</a>)
+- **ItemsHost** (ItemsPresenter, inherited from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.windows.controls.treeviewitem">TreeViewItem</a>)
 
 # Dependency Properties
 
