@@ -1,1 +1,1 @@
-- [ISupportTreeSelector.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/ISupportTreeSelector.cs)
+- [ISupportTreeSelector.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Interfaces/ISupportTreeSelector.cs) is implemented by [ExTreeNodeViewModel](ExTreeNodeViewModel)
