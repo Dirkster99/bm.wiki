@@ -2,7 +2,9 @@
 - [Home](Home)
 
 # Controls
-- Breadcrumb
+- [Breadcrumb](Breadcrumb)
+- BreadcrumbTree
+- BreadcrumbItem
 - DropDown
 - DropDownList
 - Hottrack
