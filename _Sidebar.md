@@ -9,6 +9,13 @@
 - [Hottrack](Hottrack)
 - [Switch](Switch)
 
+# ViewModels
+[ExTreeNodeViewModel](ExTreeNodeViewModel)
+- [ISupportTreeSelector](ISupportTreeSelector)
+
+[EntriesHelperViewModel](EntriesHelperViewModel)
+- [IEntriesHelper](IEntriesHelper)
+
 # Interfaces
 [IEntriesHelper](IEntriesHelper)
 - [EntriesHelperViewModel](EntriesHelperViewModel)
@@ -18,10 +25,3 @@
 
 [ITreeSelector](ITreeSelector)
 - [ISupportTreeSelector](ISupportTreeSelector)
-
-# Classes
-[ExTreeNodeViewModel](ExTreeNodeViewModel)
-- [ISupportTreeSelector](ISupportTreeSelector)
-
-[EntriesHelperViewModel](EntriesHelperViewModel)
-- [IEntriesHelper](IEntriesHelper)
