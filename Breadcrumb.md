@@ -1,5 +1,7 @@
 - [Breadcrumb.xaml](../blob/master//BmLib/Controls/Breadcrumb.xaml)/[Breadcrumb.xaml.cs](../blob/master//BmLib/Controls/Breadcrumb.xaml.cs)
 
+A breadcrumb control supports navigational use case within tree structured data. Its use cases are very similar (if not equal) to this of a tree view. However, a major difference of the breadcrumb control in comparison to a tree view is its ability to shrink with the available space, intuitive usage, and focus on showing the currently selected path. The breadcrumb control requires very idle space in comparison to a tree view control, which enables UI designers to make better use of the available space.
+
 # Parts
 - PART_Switch ([Switch](Switch))
 - PART_DropDownList ([DropDownList](DropDown-and-DropDownList))
