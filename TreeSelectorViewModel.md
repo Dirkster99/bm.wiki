@@ -1,1 +1,1 @@
-- [TreeSelectorViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/Tree/TreeSelectors/TreeSelectorViewModel.cs)
+- [TreeSelectorViewModel.cs](../blob/master/Demos/BreadcrumbTestLib/ViewModels/Breadcrumbs/Tree/TreeSelectors/TreeSelectorViewModel.cs) inherits from [ITreeSelector](ITreeSelector)
