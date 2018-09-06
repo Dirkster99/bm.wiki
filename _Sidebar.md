@@ -10,6 +10,8 @@
 - [Switch](Switch)
 
 ### ViewModels
+[BreadcrumbViewModel](BreadcrumbViewModel.cs)
+
 [ExTreeNodeViewModel](ExTreeNodeViewModel)
 - [ISupportTreeSelector](ISupportTreeSelector)
 
