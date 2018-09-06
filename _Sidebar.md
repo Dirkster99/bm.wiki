@@ -15,13 +15,13 @@
 ### ViewModels
 - [BreadcrumbViewModel](BreadcrumbViewModel)
 - [BreadcrumbTreeRootViewModel](BreadcrumbTreeRootViewModel)
-- [EntriesHelperViewModel](EntriesHelperViewModel)
+- [BreadcrumbTreeItemViewModel](BreadcrumbTreeItemViewModel)
 - [TreeRootSelectorViewModel](TreeRootSelectorViewModel)
 - [TreeSelectorViewModel](TreeSelectorViewModel)
 
 ### Interfaces
 - [IBreadcrumbViewModel](IBreadcrumbViewModel)
-- [IEntriesHelper](IEntriesHelper)
+- [IBreadcrumbTreeItemViewModel](IBreadcrumbTreeItemViewModel)
 - [ITreeSelector](ITreeSelector)
 - [ITreeRootSelector](ITreeRootSelector)
 - [ISupportTreeSelector](ISupportTreeSelector)
