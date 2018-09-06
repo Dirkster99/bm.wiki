@@ -4,7 +4,7 @@
 ### Controls
 - [Breadcrumb](Breadcrumb)
 - [BreadcrumbTree](BreadcrumbTree)
-- [BreadcrumbItem](BreadcrumbItem)
+- [BreadcrumbTreeItem](BreadcrumbItem)
 - [DropDown (DropDownList)](DropDown-and-DropDownList)
 - [Hottrack](Hottrack)
 - [Switch](Switch)
