@@ -10,13 +10,10 @@
 - [Switch](Switch)
 
 ### ViewModels
-[BreadcrumbViewModel](BreadcrumbViewModel)
-
-[ExTreeNodeViewModel](ExTreeNodeViewModel)
-- [ISupportTreeSelector](ISupportTreeSelector)
-
-[EntriesHelperViewModel](EntriesHelperViewModel)
-- [IEntriesHelper](IEntriesHelper)
+- [BreadcrumbViewModel](BreadcrumbViewModel)
+- [ExTreeNodeViewModel](ExTreeNodeViewModel)
+- [EntriesHelperViewModel](EntriesHelperViewModel)
+- [TreeRootSelectorViewModel](TreeRootSelectorViewModel)
 
 ### Interfaces
 - [IBreadcrumbViewModel](IBreadcrumbViewModel)
