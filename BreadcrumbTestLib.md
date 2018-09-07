@@ -1,4 +1,8 @@
+# Classes
 ![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Design_BreadcrumbTestLib/Classes.png)
+
+# Interfaces
+![](https://raw.githubusercontent.com/Dirkster99/Docu/master/bm/Design_BreadcrumbTestLib/ClassInterfaces.png)
 
 ### Class Templates
 #### TreeLookup
