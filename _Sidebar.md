@@ -27,4 +27,4 @@
 - [ISupportTreeSelector](ISupportTreeSelector)
 
 ### User Tests
-- [TreeViewSuggestBox](Switch TreeView to SuggestBox and back)
+- [TreeViewSuggestBox](SwitchTreeViewSuggestBox)
