@@ -25,6 +25,3 @@
 - [ITreeSelector](ITreeSelector)
 - [ITreeRootSelector](ITreeRootSelector)
 - [ISupportTreeSelector](ISupportTreeSelector)
-
-### User Driven Tests
-- [Treeview - SuggestBox Tests](TreeviewSuggestBoxTests)
